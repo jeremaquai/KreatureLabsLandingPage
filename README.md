@@ -29,7 +29,7 @@
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
-  <a href="https://github.com/jeremaquai/repo_name">
+  <a href="https://github.com/jeremaquai/KreatureLabsLandingPage">
     <img src="images/logo.png" alt="Logo" width="80" height="80">
   </a>
 
@@ -38,14 +38,14 @@
   <p align="center">
     project_description
     <br />
-    <a href="https://github.com/jeremaquai/repo_name"><strong>Explore the docs »</strong></a>
+    <a href="https://github.com/jeremaquai/KreatureLabsLandingPage"><strong>Explore the docs »</strong></a>
     <br />
     <br />
-    <a href="https://github.com/jeremaquai/repo_name">View Demo</a>
+    <a href="https://github.com/jeremaquai/KreatureLabsLandingPage">View Demo</a>
     ·
-    <a href="https://github.com/jeremaquai/repo_name/issues">Report Bug</a>
+    <a href="https://github.com/jeremaquai/KreatureLabsLandingPage/issues">Report Bug</a>
     ·
-    <a href="https://github.com/jeremaquai/repo_name/issues">Request Feature</a>
+    <a href="https://github.com/jeremaquai/KreatureLabsLandingPage/issues">Request Feature</a>
   </p>
 </div>
 
@@ -84,7 +84,7 @@
 
 [![Product Name Screen Shot][product-screenshot]](https://example.com)
 
-Here's a blank template to get started: To avoid retyping too much info. Do a search and replace with your text editor for the following: `jeremaquai`, `repo_name`, `twitter_handle`, `jeremiah-sparks-0ba36a239`, `gmail`, `jeremaquai`, `Kreature Labs Landing Page`, `project_description`
+Here's a blank template to get started: To avoid retyping too much info. Do a search and replace with your text editor for the following: `jeremaquai`, `KreatureLabsLandingPage`, `twitter_handle`, `jeremiah-sparks-0ba36a239`, `gmail`, `jeremaquai`, `Kreature Labs Landing Page`, `project_description`
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
@@ -92,14 +92,10 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 
 ### Built With
 
-* [Next.js](https://nextjs.org/)
-* [React.js](https://reactjs.org/)
-* [Vue.js](https://vuejs.org/)
-* [Angular](https://angular.io/)
-* [Svelte](https://svelte.dev/)
-* [Laravel](https://laravel.com)
-* [Bootstrap](https://getbootstrap.com)
-* [JQuery](https://jquery.com)
+* [HTML5](https://www.w3schools.com/html/)
+* [CSS](https://www.w3schools.com/css/)
+* [CHAT GPT](https://chatgpt.com/)
+
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
@@ -124,7 +120,7 @@ This is an example of how to list things you need to use the software and how to
 1. Get a free API Key at [https://example.com](https://example.com)
 2. Clone the repo
    ```sh
-   git clone https://github.com/jeremaquai/repo_name.git
+   git clone https://github.com/jeremaquai/KreatureLabsLandingPage.git
    ```
 3. Install NPM packages
    ```sh
@@ -158,7 +154,7 @@ _For more examples, please refer to the [Documentation](https://example.com)_
 - [ ] Feature 3
     - [ ] Nested Feature
 
-See the [open issues](https://github.com/jeremaquai/repo_name/issues) for a full list of proposed features (and known issues).
+See the [open issues](https://github.com/jeremaquai/KreatureLabsLandingPage/issues) for a full list of proposed features (and known issues).
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
@@ -196,7 +192,7 @@ Distributed under the MIT License. See `LICENSE.txt` for more information.
 
 Your Name - [@twitter_handle](https://twitter.com/twitter_handle) - jeremaquai@gmail.com
 
-Project Link: [https://github.com/jeremaquai/repo_name](https://github.com/jeremaquai/repo_name)
+Project Link: [https://github.com/jeremaquai/KreatureLabsLandingPage](https://github.com/jeremaquai/KreatureLabsLandingPage)
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
@@ -215,16 +211,16 @@ Project Link: [https://github.com/jeremaquai/repo_name](https://github.com/jerem
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
-[contributors-shield]: https://img.shields.io/github/contributors/jeremaquai/repo_name.svg?style=for-the-badge
-[contributors-url]: https://github.com/jeremaquai/repo_name/graphs/contributors
-[forks-shield]: https://img.shields.io/github/forks/jeremaquai/repo_name.svg?style=for-the-badge
-[forks-url]: https://github.com/jeremaquai/repo_name/network/members
-[stars-shield]: https://img.shields.io/github/stars/jeremaquai/repo_name.svg?style=for-the-badge
-[stars-url]: https://github.com/jeremaquai/repo_name/stargazers
-[issues-shield]: https://img.shields.io/github/issues/jeremaquai/repo_name.svg?style=for-the-badge
-[issues-url]: https://github.com/jeremaquai/repo_name/issues
-[license-shield]: https://img.shields.io/github/license/jeremaquai/repo_name.svg?style=for-the-badge
-[license-url]: https://github.com/jeremaquai/repo_name/blob/master/LICENSE.txt
+[contributors-shield]: https://img.shields.io/github/contributors/jeremaquai/KreatureLabsLandingPage.svg?style=for-the-badge
+[contributors-url]: https://github.com/jeremaquai/KreatureLabsLandingPage/graphs/contributors
+[forks-shield]: https://img.shields.io/github/forks/jeremaquai/KreatureLabsLandingPage.svg?style=for-the-badge
+[forks-url]: https://github.com/jeremaquai/KreatureLabsLandingPage/network/members
+[stars-shield]: https://img.shields.io/github/stars/jeremaquai/KreatureLabsLandingPage.svg?style=for-the-badge
+[stars-url]: https://github.com/jeremaquai/KreatureLabsLandingPage/stargazers
+[issues-shield]: https://img.shields.io/github/issues/jeremaquai/KreatureLabsLandingPage.svg?style=for-the-badge
+[issues-url]: https://github.com/jeremaquai/KreatureLabsLandingPage/issues
+[license-shield]: https://img.shields.io/github/license/jeremaquai/KreatureLabsLandingPage.svg?style=for-the-badge
+[license-url]: https://github.com/jeremaquai/KreatureLabsLandingPage/blob/master/LICENSE.txt
 [linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555
 [linkedin-url]: https://linkedin.com/in/jeremiah-sparks-0ba36a239
 [product-screenshot]: images/screenshot.png
